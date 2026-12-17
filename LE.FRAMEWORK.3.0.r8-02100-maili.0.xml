@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="clo" fetch="https://git.codelinaro.org" review="codelinaro.org"/>
+  <default remote="clo" revision="refs/heads/LE.FRAMEWORK.3.0"/>
+  <project name="clo/le/OTA/build" path="src/OTA/build" revision="bf50bc1c025709071e57db480f098cbbf6b76056" upstream="refs/heads/le-ota.lnx.2.0.r55-rel"/>
+  <project name="clo/le/OTA/device/qcom/common" path="src/OTA/device/qcom/common" revision="8d57a94f4a63ee4a8138ae280f7226e21b3e17ac" upstream="refs/heads/le-ota.lnx.2.0.r55-rel"/>
+  <project name="clo/le/OTA/external/bsdiff" path="src/OTA/external/bsdiff" revision="0db1c9b59c1c0479e2753cb8cf98a09d62bc4ff0" upstream="refs/heads/le-ota.lnx.2.0.r55-rel"/>
+  <project name="clo/le/OTA/platform/external/libdivsufsort" path="src/OTA/external/libdivsufsort" revision="70a94c7454df52eefe5da0a3cd1c10952742d3e6" upstream="refs/heads/le-ota.lnx.2.0.r55-rel"/>
+  <project name="clo/le/OTA/recovery" path="src/OTA/recovery" revision="49198f46525a9b6d93295ff211146108591677dc" upstream="refs/heads/le-ota.lnx.2.0.r55-rel"/>
+  <project name="clo/le/OTA/system/core" path="src/OTA/system/core" revision="af2f7d7bd17c26a3306ccf8f707d8a772841e563" upstream="refs/heads/le-ota.lnx.2.0.r55-rel"/>
+  <project name="clo/le/OTA/system/extras" path="src/OTA/system/extras" revision="4814452eebac0b1991fb80f634536d7a6130ef5f" upstream="refs/heads/le-ota.lnx.2.0.r55-rel"/>
+  <project name="clo/ype/external/openembedded.org/meta-openembedded" path="poky/meta-openembedded" revision="6c9f1f8d4538119803bf793747b65e4d23c33544" upstream="refs/heads/oe-meta-openembedded.lnx.5.0.r11-rel"/>
+  <project name="clo/ype/external/yoctoproject.org/poky" path="poky" revision="befba2efac7dfbcdbf6316009018c9767ca3bd1e" upstream="refs/heads/yocto-upstream.lnx.6.0.r11-rel"/>
+  <project name="clo/le/meta-qti-bsp" path="poky/meta-qti-bsp" revision="6eb8d2c482a3e35f42106039585196381cf52ef5" upstream="refs/heads/yocto.lnx.6.0.r9-rel"/>
+  <project name="clo/le/meta-qti-distro" path="poky/meta-qti-distro" revision="764b4242b4199567abedebfdcf24c7422f5e957e" upstream="refs/heads/yocto.lnx.6.0.r9-rel"/>
+  <project name="clo/le/meta-qti-sepolicy" path="poky/meta-qti-sepolicy" revision="e8ed100aae57771197a294d87b09fc848aaa2134" upstream="refs/heads/le-sepolicy.lnx.6.0.r9-rel"/>
+  <project name="clo/le/meta-selinux" path="poky/meta-selinux" revision="2f31ea97bdb585caccc0f4c7901c712374b09856" upstream="refs/heads/le-sepolicy.lnx.6.0.r9-rel"/>
+  <project name="clo/le/platform/external/safe-iop" path="src/external/safe-iop" revision="aa0725fb1da35e47676b6da30009322eb5ed59be" upstream="refs/heads/le-blast.lnx.2.0.r51-rel"/>
+  <project name="clo/le/platform/system/core" path="src/system/core" revision="15a403d9ab5bae145dea7f59d4085659a552b939" upstream="refs/heads/le-blast.lnx.2.0.r51-rel"/>
+  <project name="clo/le/platform/system/extras" path="src/system/extras" revision="6d7fc80b69da31a27bcf75da26004ce876a4d1fe" upstream="refs/heads/le-blast.lnx.2.0.r51-rel"/>
+  <project name="clo/le/platform/system/memory_repo" path="src/system/memory" revision="ee1163c598ba2a1a0c0f53b97b3e063665695817" upstream="refs/heads/memory-le-apps.lnx.1.0.r128-rel"/>
+  <project name="clo/le/platform/system/memory/libdmabufheap" path="src/system/memory/libdmabufheap" revision="c4944ad6ba34dba200a4f127b43e2c94e109fb99" upstream="refs/heads/memory-le-apps.lnx.1.0.r128-rel"/>
+  <project name="clo/le/platform/system/memory/libmeminfo" path="src/system/memory/libmeminfo" revision="e5690f41db4637600d40b74d7eb8207837edfb85" upstream="refs/heads/memory-le-apps.lnx.1.0.r128-rel"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/le-framework" path="src/frameworks" revision="dba22eecb8288d1d716a60aed512d8a1998c9b55" upstream="refs/heads/le-frameworks.lnx.3.0.r51-rel"/>
+  <project name="clo/le/qc/components/le-blast.lnx/oe-recipes-oss" path="poky/meta-qti-bsp/recipes-blast" revision="666fdedac167d8601f35859292421513877b82e8" upstream="refs/heads/le-blast.lnx.2.0.r51-rel"/>
+  <project name="clo/le/qc/components/le-frameworks.lnx/oe-recipes-oss" path="poky/meta-qti-bsp/recipes-frameworks" revision="66b9d4a4caa46ef47754c1e178a89aa76061792b" upstream="refs/heads/le-frameworks.lnx.3.0.r51-rel"/>
+  <project name="clo/le/qti-conf" path="poky/qti-conf" revision="a1012219441b50062a03b51bb4944af9d361bf35" upstream="refs/heads/yocto.lnx.6.0.r9-rel">
+    <linkfile src="set_bb_env.sh" dest="setup-environment"/>
+  </project>
+</manifest>
